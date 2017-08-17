@@ -10,10 +10,19 @@ A MIDI device is an item such as a keyboard, synthesizer, or sequencer.  There a
 
 ## MIDI controller
 
+The following references describe the specifications and concepts behind USB MIDI controllers.
+
+* http://www.usb.org/developers/docs/devclass_docs/
+
+* https://www.midi.org/articles/basic-of-usb
+
 ## MIDI software driver
 
+When the USB MIDI controller is attached to a computer, a software driver is used process the communication between the controller and the computer.  This driver is normally downloaded from the web site of the vendor for the controller, and there will be different versions for different operating systems.
 
 ## Operating System Daemon
+
+
 
 ## Digital Audio Workshop (DAW)
 
